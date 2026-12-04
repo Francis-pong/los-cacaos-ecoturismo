@@ -57,10 +57,20 @@ function initMap() {
   L.control.zoom({ position: 'bottomright' }).addTo(map);
   // OpenStreetMap's standard raster tiles do not require a private API key.
   // Keep the visible attribution and the browser's default Referer behavior.
-  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  const streets = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
     maxZoom: 19,
     attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
-  }).addTo(map);
+  });
+  const terrain = L.tileLayer('https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png', {
+    maxZoom: 17,
+    attribution: 'Map data: &copy; OpenStreetMap contributors, SRTM | Map style: OpenTopoMap'
+  });
+  const satellite = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
+    maxZoom: 19,
+    attribution: 'Tiles &copy; Esri'
+  });
+  streets.addTo(map);
+  L.control.layers({ 'Calles': streets, 'Relieve 3D': terrain, 'Satélite': satellite }, null, { position: 'topright', collapsed: false }).addTo(map);
   rivers.forEach(river => {
     const marker = L.marker(river.coordinates, { icon: iconFor(river) }).addTo(map);
     marker.on('click', () => selectRiver(river.id));
@@ -70,7 +80,7 @@ function initMap() {
   requestAnimationFrame(() => {
     map.invalidateSize({ pan: false });
     if (routeBounds.isValid()) map.fitBounds(routeBounds, {
-      paddingTopLeft: [72, 52], paddingBottomRight: [72, 52], maxZoom: 12, animate: false
+      paddingTopLeft: [55, 45], paddingBottomRight: [55, 45], maxZoom: 11, animate: false
     });
   });
 }
