@@ -1,0 +1,129 @@
+[
+  {
+    "id": "mah",
+    "name": "Río Mahomita",
+    "aka": "Río Colorado",
+    "category": "Río de montaña",
+    "difficulty": "Moderada",
+    "vehicle": "Vehículo alto recomendado; confirma el tramo con tu guía",
+    "duration": "Coordinar ruta",
+    "description": "Río de montaña emblemático de Los Cacaos, también conocido como Río Colorado. Agua fresca, piedras lisas y paisaje verde.",
+    "coordinates": [18.5280, -70.3001],
+    "coordinatesNote": "Referencia aproximada del área; no es un acceso GPS verificado.",
+    "accessSteps": ["Coordina el punto de encuentro en el municipio con un guía local.", "Confirma si el tramo final requiere vehículo alto o 4×4 según el clima.", "Sigue el sendero indicado por tu guía y pregunta por el caudal antes de entrar al agua."],
+    "tags": ["Moderada", "4x4", "Río"],
+    "photos": [
+      "https://eldia.com.do/wp-content/uploads/2022/03/25_03_2022-ELDIA_VIERNES_250322_-Nacionales12-3.webp",
+      "https://upload.wikimedia.org/wikipedia/commons/7/70/San_Cristobal_Dominican_Republic_landscape.jpg",
+      "https://eldia.com.do/wp-content/uploads/2022/03/25_03_2022-ELDIA_VIERNES_250322_-Nacionales12-2-300x195.jpg"
+    ]
+  },
+  {
+    "id": "rojo",
+    "name": "Río Rojo · Valle de Dios",
+    "aka": "Río Colorao",
+    "category": "Senderismo y río",
+    "difficulty": "Desafiante",
+    "vehicle": "Transporte local hasta el punto de inicio; confirmar con guía",
+    "duration": "Jornada larga",
+    "description": "Un cauce de tonos rojizos entre vegetación de montaña. El Valle de Dios es uno de los parajes más singulares de la zona.",
+    "coordinates": [18.5060, -70.3150],
+    "coordinatesNote": "Referencia aproximada del área; no es un acceso GPS verificado.",
+    "accessSteps": ["Acuerda transporte y hora de salida con guía local.", "La caminata puede ser larga; confirma duración y condición física requerida.", "Revisa clima y caudal antes de iniciar. No cruces con lluvia o crecida."],
+    "tags": ["Desafiante", "Senderismo", "4x4"],
+    "photos": [
+      "https://eldia.com.do/wp-content/uploads/2022/03/25_03_2022-ELDIA_VIERNES_250322_-Nacionales12-3.webp",
+      "https://upload.wikimedia.org/wikipedia/commons/7/70/San_Cristobal_Dominican_Republic_landscape.jpg"
+    ]
+  },
+  {
+    "id": "dos-aguas",
+    "name": "Las Dos Aguas",
+    "aka": "Charcos del Nizao",
+    "category": "Charcos · Río Nizao",
+    "difficulty": "Desafiante",
+    "vehicle": "Vehículo alto y caminata; acceso por confirmar",
+    "duration": "~1 h 30 min a pie",
+    "description": "Dos tonalidades se encuentran en el río Nizao, en un escenario natural de pozas y roca.",
+    "coordinates": [18.4700, -70.3350],
+    "coordinatesNote": "Referencia aproximada del área; no es un acceso GPS verificado.",
+    "accessSteps": ["Confirma el acceso habilitado en el entorno de la presa Jigüey.", "Pregunta al guía por estado del camino, estacionamiento y tiempo real de caminata.", "No entres al agua si la corriente sube o el tiempo cambia."],
+    "tags": ["Desafiante", "4x4", "Río"],
+    "photos": [
+      "https://eldia.com.do/wp-content/uploads/2022/03/25_03_2022-ELDIA_VIERNES_250322_-Nacionales12-2-300x195.jpg",
+      "https://eldia.com.do/wp-content/uploads/2022/03/25_03_2022-ELDIA_VIERNES_250322_-Nacionales12-3.webp"
+    ]
+  },
+  {
+    "id": "taina",
+    "name": "La Taína",
+    "aka": "Arroyo Arenoso",
+    "category": "Arroyo · Cascada",
+    "difficulty": "Moderada",
+    "vehicle": "Vehículo alto recomendado; verificar ruta",
+    "duration": "35–45 min a pie",
+    "description": "Sendero por el Arroyo Arenoso con pozas y una cascada al inicio de la ruta.",
+    "coordinates": [18.4920, -70.3210],
+    "coordinatesNote": "Referencia aproximada del área; no es un acceso GPS verificado.",
+    "accessSteps": ["Pide a un guía el punto de inicio de la vereda.", "El tiempo de caminata es orientativo y depende del clima y del grupo.", "Usa calzado de buen agarre y confirma que el paso esté abierto."],
+    "tags": ["Moderada", "Senderismo", "Río"],
+    "photos": [
+      "https://upload.wikimedia.org/wikipedia/commons/7/70/San_Cristobal_Dominican_Republic_landscape.jpg",
+      "https://eldia.com.do/wp-content/uploads/2022/03/25_03_2022-ELDIA_VIERNES_250322_-Nacionales12-2-300x195.jpg"
+    ]
+  },
+  {
+    "id": "tabernaculo",
+    "name": "El Tabernáculo",
+    "aka": "Arroyo Santa Cruz",
+    "category": "Cañón natural · Cascada",
+    "difficulty": "Desafiante",
+    "vehicle": "Vehículo alto/4×4 recomendado; validar condiciones",
+    "duration": "Con guía local",
+    "description": "Formación rocosa y cascada en el Arroyo Santa Cruz, cerca de la presa de Aguacate.",
+    "coordinates": [18.5530, -70.2780],
+    "coordinatesNote": "Referencia aproximada del área; no es un acceso GPS verificado.",
+    "accessSteps": ["Coordina transporte con guía; la ruta tiene subidas y bajadas.", "Confirma el acceso al arroyo Santa Cruz y las condiciones del camino.", "Lleva agua y sigue las indicaciones locales en el cañón."],
+    "tags": ["Desafiante", "4x4", "Senderismo"],
+    "photos": [
+      "https://upload.wikimedia.org/wikipedia/commons/7/70/San_Cristobal_Dominican_Republic_landscape.jpg",
+      "https://eldia.com.do/wp-content/uploads/2022/03/25_03_2022-ELDIA_VIERNES_250322_-Nacionales12-3.webp"
+    ]
+  },
+  {
+    "id": "nizao",
+    "name": "Charcos del Nizao",
+    "aka": "Río Nizao",
+    "category": "Río · Charcos",
+    "difficulty": "Moderada",
+    "vehicle": "Vehículo alto recomendado; consulta al guía",
+    "duration": "Ruta guiada",
+    "description": "Pozas naturales en el río Nizao, en la comunidad de Nizao, Los Cacaos.",
+    "coordinates": [18.4840, -70.3490],
+    "coordinatesNote": "Referencia aproximada del área; no es un acceso GPS verificado.",
+    "accessSteps": ["Organiza el punto de encuentro y transporte con un guía local.", "Pregunta por corrientes, profundidad y condiciones del agua ese día.", "Respeta las zonas de baño recomendadas por el guía."],
+    "tags": ["Moderada", "Río"],
+    "photos": [
+      "https://eldia.com.do/wp-content/uploads/2022/03/25_03_2022-ELDIA_VIERNES_250322_-Nacionales12-2-300x195.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/7/70/San_Cristobal_Dominican_Republic_landscape.jpg"
+    ]
+  },
+  {
+    "id": "salto-benito",
+    "name": "Salto de Benito",
+    "aka": "Cascada",
+    "category": "Cascada · Senderismo",
+    "difficulty": "Por confirmar",
+    "vehicle": "Consultar a guía local",
+    "duration": "Ruta guiada",
+    "description": "Cascada mencionada entre los atractivos naturales del municipio.",
+    "coordinates": [18.5380, -70.3190],
+    "coordinatesNote": "Referencia aproximada del área; no es un acceso GPS verificado.",
+    "accessSteps": ["Solicita punto de acceso e indicaciones a un guía local.", "Confirma duración, estado del sendero y vehículo recomendado.", "Consulta el pronóstico y el caudal antes de salir."],
+    "tags": ["Senderismo"],
+    "photos": [
+      "https://upload.wikimedia.org/wikipedia/commons/7/70/San_Cristobal_Dominican_Republic_landscape.jpg",
+      "https://eldia.com.do/wp-content/uploads/2022/03/25_03_2022-ELDIA_VIERNES_250322_-Nacionales12-3.webp"
+    ]
+  }
+]
