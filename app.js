@@ -55,8 +55,11 @@ function initMap() {
   if (!window.L || !document.querySelector('#real-map')) return;
   map = L.map('real-map', { scrollWheelZoom: true, zoomControl: false }).setView([18.522, -70.305], 12);
   L.control.zoom({ position: 'bottomright' }).addTo(map);
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {
-    maxZoom: 19, subdomains: 'abcd', attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; CARTO'
+  // OpenStreetMap's standard raster tiles do not require a private API key.
+  // Keep the visible attribution and the browser's default Referer behavior.
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    maxZoom: 19,
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
   }).addTo(map);
   rivers.forEach(river => {
     const marker = L.marker(river.coordinates, { icon: iconFor(river) }).addTo(map);
@@ -147,3 +150,4 @@ renderDirectory('stay-directory',demoStays,'Compara por noche');
 renderDirectory('food-directory',demoFoods,'Compara por persona o consumo');
 const riverDirectory=document.querySelector('#river-directory');
 if(riverDirectory) fetch(DATA_URL).then(r=>r.json()).then(data=>{riverDirectory.innerHTML=data.map(r=>`<article class="river-card"><img src="${esc(r.photos[0])}" alt="${esc(r.name)}" loading="lazy"><div class="river-body"><span class="badge">${esc(r.category)}</span><h3>${esc(r.name)}</h3><p>${esc(r.description)}</p><div class="river-meta">◌ ${esc(r.difficulty)} · ${esc(r.duration)}</div><p>${esc(r.accessSteps[0])}</p></div></article>`).join('')});
+
