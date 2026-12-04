@@ -80,7 +80,7 @@ function initMap() {
   requestAnimationFrame(() => {
     map.invalidateSize({ pan: false });
     if (routeBounds.isValid()) map.fitBounds(routeBounds, {
-      paddingTopLeft: [55, 45], paddingBottomRight: [55, 45], maxZoom: 11, animate: false
+      paddingTopLeft: [38, 35], paddingBottomRight: [38, 35], maxZoom: 13, animate: false
     });
   });
 }
