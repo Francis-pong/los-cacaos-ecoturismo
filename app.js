@@ -113,9 +113,19 @@ document.querySelectorAll('[data-difficulty]').forEach(button => button.addEvent
 }));
 document.querySelectorAll('[data-mobile-view]').forEach(button => button.addEventListener('click', () => {
   const showList = button.dataset.mobileView === 'list';
-  document.querySelector('.explorer-shell').classList.toggle('mobile-map', !showList);
+  const explorer = document.querySelector('.explorer-shell');
+  explorer.classList.toggle('mobile-map', !showList);
   document.querySelectorAll('[data-mobile-view]').forEach(item => item.classList.toggle('active', item === button));
-  if (!showList && map) setTimeout(() => map.invalidateSize(), 80);
+  const isMobile = window.matchMedia('(max-width: 680px)').matches;
+  if (isMobile) {
+    document.documentElement.style.scrollBehavior = 'auto';
+    window.scrollTo(0, 0);
+    requestAnimationFrame(() => window.scrollTo(0, 0));
+  }
+  if (!showList && map) setTimeout(() => {
+    map.invalidateSize({ pan: false });
+    if (isMobile) requestAnimationFrame(() => window.scrollTo(0, 0));
+  }, 220);
 }));
 document.querySelector('.mobile-menu')?.addEventListener('click', () => document.querySelector('.navlinks')?.classList.toggle('open'));
 
@@ -150,4 +160,3 @@ renderDirectory('stay-directory',demoStays,'Compara por noche');
 renderDirectory('food-directory',demoFoods,'Compara por persona o consumo');
 const riverDirectory=document.querySelector('#river-directory');
 if(riverDirectory) fetch(DATA_URL).then(r=>r.json()).then(data=>{riverDirectory.innerHTML=data.map(r=>`<article class="river-card"><img src="${esc(r.photos[0])}" alt="${esc(r.name)}" loading="lazy"><div class="river-body"><span class="badge">${esc(r.category)}</span><h3>${esc(r.name)}</h3><p>${esc(r.description)}</p><div class="river-meta">◌ ${esc(r.difficulty)} · ${esc(r.duration)}</div><p>${esc(r.accessSteps[0])}</p></div></article>`).join('')});
-
